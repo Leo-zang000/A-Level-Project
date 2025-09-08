@@ -1,0 +1,38 @@
+code,name,year,filler,1,2,3,4,5,populationDensity,
+E09000001,City of London,2020,GLA Population Projections,8046,290.4,314.9,27.7,2.9,2770.7
+E09000002,Barking and Dagenham,2020,GLA Population Projections,218367,3610.8,3779.9,60.5,36.1,6047.6
+E09000003,Barnet,2020,GLA Population Projections,407148,8674.8,8674.8,46.9,86.7,4693.4  
+E09000004,Bexley,2020,GLA Population Projections,254970,6058.1,6428.6,42.1,60.6,4208.8  
+E09000005,Brent,2020,GLA Population Projections,343853,4323.3,4323.3,79.5,43.2,7953.6  
+E09000006,Bromley,2020,GLA Population Projections,336395,15013.5,15013.5,22.4,150.1,2240.6  
+E09000007,Camden,2020,GLA Population Projections,257384,2178.9,2178.9,118.1,21.8,11812.4  
+E09000008,Croydon,2020,GLA Population Projections,400272,8650.4,8650.4,46.3,86.5,4627.2  
+E09000009,Ealing,2020,GLA Population Projections,361833,5554.4,5554.4,65.1,55.5,6514.3  
+E09000010,Enfield,2020,GLA Population Projections,342993,8083.2,8220.1,42.4,80.8,4243.3  
+E09000011,Greenwich,2020,GLA Population Projections,292466,4733.4,5043.9,61.8,47.3,6178.8  
+E09000012,Hackney,2020,GLA Population Projections,289488,1904.9,1904.9,152.0,19.0,15197.0  
+E09000013,Hammersmith and Fulham,2020,GLA Population Projections,190721,1639.7,1715.4,116.3,16.4,11631.1
+E09000014,Haringey,2020,GLA Population Projections,288913,2959.8,2959.8,97.6,29.6,9761.1  
+E09000015,Harrow,2020,GLA Population Projections,261348,5046.3,5046.3,51.8,50.5,5179.0  
+E09000016,Havering,2005,ONS MYE,226990,11235.0,11445.7,20.2,112.3,2020.4   
+E09000016,Havering,2020,GLA Population Projections,261830,11235.0,11445.7,23.3,112.3,2330.5  
+E09000017,Hillingdon,2020,GLA Population Projections,316253,11570.1,11570.1,27.3,115.7,2733.4  
+E09000018,Hounslow,2020,GLA Population Projections,284358,5597.8,5658.5,50.8,56.0,5079.8  
+E09000019,Islington,2020,GLA Population Projections,242827,1485.7,1485.7,163.4,14.9,16344.7  
+E09000020,Kensington and Chelsea,2020,GLA Population Projections,160794,1212.4,1238.4,132.6,12.1,13262.4
+E09000021,Kingston upon Thames,2020,GLA Population Projections,182728,3726.1,3726.1,49.0,37.3,4904.0
+E09000022,Lambeth,2020,GLA Population Projections,340324,2681.0,2724.9,126.9,26.8,12693.9  
+E09000023,Lewisham,2020,GLA Population Projections,317465,3514.9,3532.0,90.3,35.1,9031.9  
+E09000024,Merton,2020,GLA Population Projections,212658,3762.5,3762.5,56.5,37.6,5652.1  
+E09000025,Newham,2020,GLA Population Projections,363552,3619.8,3857.4,100.4,36.2,10043.3  
+E09000026,Redbridge,2020,GLA Population Projections,312264,5641.9,5644.2,55.3,56.4,5534.7  
+E09000027,Richmond upon Thames,2020,GLA Population Projections,201713,5740.7,5876.1,35.1,57.4,3513.7
+E09000028,Southwark,2020,GLA Population Projections,330290,2886.2,2991.3,114.4,28.9,11443.8  
+E09000029,Sutton,2020,GLA Population Projections,211297,4384.7,4384.7,48.2,43.8,4819.0  
+E09000030,Tower Hamlets,2020,GLA Population Projections,328043,1978.1,2157.9,165.8,19.8,16583.5 
+E09000031,Waltham Forest,2020,GLA Population Projections,290024,3880.8,3880.8,74.7,38.8,7473.3 
+E09000032,Wandsworth,2020,GLA Population Projections,332731,3426.4,3522.0,97.1,34.3,9710.8  
+E09000033,Westminster,2020,GLA Population Projections,259981,2148.7,2203.0,121.0,21.5,12099.5  
+E12000007,Greater London,2020,GLA Population Projections,9203331,157214.7,159470.6,58.5,1572.1,5854.0 
+E13000001,Inner London,2020,GLA Population Projections,3710562,31929.2,32796.3,116.2,319.3,11621.2 
+E13000002,Outer;London,2020,GLA;Population;Projections,5492769,125423.6,126675.6,43.8,1254.2,4379.4
